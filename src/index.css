@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold-accent: #C59B4E;
+  --color-success: #2E6F40;
+  --color-on-success: #FFFFFF;
+
+  --color-light-primary: #5F3E14;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #7A5529;
+  --color-light-on-primary-container: #FFCC96;
+
+  --color-light-secondary: #246678;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #ABE9FE;
+  --color-light-on-secondary-container: #296A7C;
+
+  --color-light-tertiary: #743100;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #994300;
+  --color-light-on-tertiary-container: #FFCAAF;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #FCF9F2;
+  --color-light-on-background: #1C1C18;
+  --color-light-surface: #FCF9F2;
+  --color-light-surface-dim: #DCDAD3;
+  --color-light-surface-bright: #FCF9F2;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F6F3EC;
+  --color-light-surface-container: #F0EEE7;
+  --color-light-surface-container-high: #EBE8E1;
+  --color-light-surface-container-highest: #E5E2DB;
+
+  --color-light-on-surface: #1C1C18;
+  --color-light-surface-variant: #F0E0D1;
+  --color-light-on-surface-variant: #4F453B;
+  --color-light-outline: #827569;
+  --color-light-outline-variant: #D3C4B6;
+  --color-light-inverse-surface: #31312C;
+  --color-light-inverse-on-surface: #F3F0EA;
+  --color-light-inverse-primary: #EFBD88;
+
+  --font-display: "Baskervville", Georgia, serif;
+  --font-headline: "Baskervville", Georgia, serif;
+  --font-title: "Lato", system-ui, sans-serif;
+  --font-body: "Lato", system-ui, sans-serif;
+  --font-label: "Lato", system-ui, sans-serif;
+  --font-mono: "Spline Sans Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+    font-family: var(--font-body);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
